@@ -1,0 +1,98 @@
+/* Global Section */
+*,
+*::after,
+*::before {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body
+{
+    background-color: #e3e2ea;
+    height: 100vh;
+}
+.content h2 {
+    color:#3F1D38 ;
+    font-family: "Pacifico", cursive;
+    font-size: 45px;
+    position:relative;
+    z-index: 9999;
+}
+.content h2::before
+{
+    content: "";
+    position: absolute;
+    width: 30%;
+    height: 35%;    
+    background: linear-gradient(45deg , #E3E2EA , #3f1d388a);
+    bottom: 0px;  
+    transition: 0.5s;
+    z-index: -1;
+    border-radius: 5px;
+
+}
+.content h2:hover::before
+{
+    height: 80%;  
+    background: linear-gradient(45deg , #E3E2EA , #3f1d388a);
+}
+.heading span ,i
+{
+    background: linear-gradient(45deg ,#3f1d38bc, #38283A , #3f1d384b);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-family: "Righteous", sans-serif;    
+    font-weight: 600;
+    font-size: 26px
+}   
+.dot
+{
+    border-top: 2px dotted #3f1d388a;
+    padding-block: 30px;
+}
+input ,.input-group span 
+{
+    background-color: #3f1d388a;
+}
+.submit-button
+{
+    background-color: #3f1d388a;
+}
+.table
+{
+    padding: 30px;
+    background-color: #3f1d388a;
+    color: #ffff;
+    border-radius: 10px;
+}
+.visit
+{
+    background-color:  #E3E2EA;
+}
+.delete
+{
+    background-color: #3f1d388a;
+    color: #ffff;
+}
+
+.is-invalid {
+    border-color: #dc3545 !important;
+    box-shadow: 0 0 0 0.2rem rgba(220, 53, 69, 0.25);
+}
+
+.alert {
+    display: none;
+    animation: slideDown 0.3s ease-in-out;
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

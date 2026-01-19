@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- favIcon -->
+    <link rel="shortcut icon" href="imgs/bookmark-regular-full.svg" type="image/x-icon">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <!-- bootstrap -->
+    <link rel="stylesheet" href="css/css bootstrap/bootstrap.min.css">
+    <!-- font awesome -->
+    <link rel="stylesheet" href="css/all.min.css">
+    <!-- css -->
+    <link rel="stylesheet" href="css/style.css">
+    <title>Bookmarker</title>
+</head>
+<body>
+    <div class="container mt-3">
+        <div class="row">
+            <div class="content col-md-12 w-75 m-auto p-4">
+                <h2 class="text-center mb-4 ">Bookmarker</h2>
+                <div class="text-center heading dot">
+                    <i class="fa-solid fa-bookmark"></i>
+                    <span> Bookmark your favorite sites</span>
+                    <i class="fa-solid fa-bookmark"></i>
+                </div>
+                <div class=" mb-4">
+                    <div class="input-group">
+                        <i class="fa-solid fa-book-bookmark fs-5 mb-1 me-2"></i>
+                        <label for="SiteName" class="form-label"> Site Name</label>
+                    </div>
+                    <input type="text" class="form-control d-block" id="SiteName" placeholder="Site Name" />
+                </div>
+                <div class="mb-3">
+                    <i class="fa-solid fa-link me-2 fs-5"></i>
+                    <label for="basic-url" class="form-label">Site URL</label>
+                    <div class="input-group">
+                        <span class="input-group-text" id="basic-addon3">https://example.com</span>
+                        <input type="text" class="form-control" id="basicUrl"
+                            aria-describedby="basic-addon3 basic-addon4">
+                    </div>
+                    <div id="urlError" class="alert alert-danger mt-2" role="alert">
+                        <i class="fa-solid fa-circle-exclamation me-2"></i>
+                        <strong>Invalid URL!</strong> Please enter a valid URL starting with http:// or https:// 
+                    </div>
+                    <button onclick="addData()" id="submitBtn" class="btn submit-button px-4 mt-4">Submit</button>
+                </div>
+            </div>
+            <div id="bookmarks-list"></div>
+        </div>
+    </div>
+    <div class="container">
+        <div class="row" id="table-data">
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th class="ps-5">Index</th>
+                        <th>Site Name</th>
+                        <th>Site URL</th>
+                        <th>Visit</th>
+                        <th>Delete</th>
+                    </tr>
+                </thead>
+                <tbody id="table-body">
+                </tbody>
+            </table>
+        </div>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
